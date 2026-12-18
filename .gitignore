@@ -1,0 +1,29 @@
+# Segredos e chaves — nunca versionar
+.env
+*.key
+*.pem
+*.p12
+*chave*
+*key_file*
+id_rsa*
+id_ed25519*
+
+# Backups e dados — nunca versionar
+*.enc
+*.gpg
+*.tar.gz
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backups/
+dados/
+
+# Configuração real (só o exemplo é versionado)
+config.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/

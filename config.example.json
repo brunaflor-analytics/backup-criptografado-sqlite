@@ -1,0 +1,6 @@
+{
+  "fontes": ["/caminho/ficticio/dados", "/caminho/ficticio/configuracoes"],
+  "destino": "/caminho/ficticio/backups",
+  "retencao_dias": 14,
+  "prefixo": "backup"
+}
